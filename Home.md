@@ -25,13 +25,6 @@ This library solves a common problem in diagram editors: **viewport culling**. W
 - ✅ TypeScript support
 - ✅ Zero runtime dependencies except React
 
-## Quick Navigation
-
-- [Getting Started](/wiki/Getting-Started) - Installation and first export
-- [API Reference](/wiki/API-Reference) - Complete API documentation
-- [Examples](/wiki/Examples) - Code examples for common use cases
-- [Contributing](/wiki/Contributing) - How to contribute to the project
-
 ## Why Use This Library?
 
 | Problem | Solution |
@@ -171,12 +164,6 @@ function DiagramEditor() {
   // ... rest of your component
 }
 ```
-
-## What's Next?
-
-- Check the [API Reference](/wiki/API-Reference) for all options
-- See [Examples](/wiki/Examples) for advanced use cases
-- Learn about [Viewport Culling](/wiki/Viewport-Culling) if you use virtualization
 
 ---
 
@@ -811,8 +798,7 @@ By participating in this project, you agree to maintain a respectful and inclusi
 
 If you find a bug or have a suggestion:
 
-1. Check if the issue already exists in [GitHub Issues](https://github.com/Manu-OK-code/ok-canvas-export/issues)
-2. If not, create a new issue with:
+1. If not, create a new issue with:
    - Clear title and description
    - Steps to reproduce
    - Expected vs actual behavior
@@ -823,7 +809,7 @@ If you find a bug or have a suggestion:
 1. **Fork the repository**
 2. **Clone your fork**
 ```bash
-git clone https://github.com/your-username/ok-canvas-export.git
+git clone https://github.com/Manu-OK-code/ok-canvas-export.git
 cd ok-canvas-export
 ```
 
@@ -990,47 +976,3 @@ OK-CANVAS-EXPORT by Manu-OK-code
 ---
 
 This license applies to all code and documentation in this repository.
-
----
-
-## Instructions to Create the Wiki
-
-1. **Go to your GitHub repository**
-   https://github.com/Manu-OK-code/ok-canvas-export
-
-2. **Click on "Wiki" tab**
-
-3. **Create the "_Sidebar" page** (this appears on all pages)
-   
-   Content:
-   # Navigation
-   
-   - [Home](/wiki/Home)
-   - [Getting Started](/wiki/Getting-Started)
-   - [API Reference](/wiki/API-Reference)
-   - [Examples](/wiki/Examples)
-   - [Viewport Culling](/wiki/Viewport-Culling)
-   - [Contributing](/wiki/Contributing)
-   - [License](/wiki/License)
-
-4. **Create each page** using the content provided above:
-   - Home
-   - Getting-Started
-   - API-Reference
-   - Examples
-   - Viewport-Culling
-   - Contributing
-   - License
-
-5. **Optional: Create "_Footer" page**
-   ```markdown
-   ---
-   [OK-CANVAS-EXPORT](https://github.com/Manu-OK-code/ok-canvas-export) • MIT License
-   ```
-
-The wiki will now be live at:
-```
-https://github.com/Manu-OK-code/ok-canvas-export/wiki
-```
-
-Would you like me to adjust any section or add more content?
